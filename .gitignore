@@ -1,0 +1,13 @@
+# data is too large for GitHub - everyone downloads it from the source (see README)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+models/*.joblib
+outputs/metrics.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store

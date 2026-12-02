@@ -1,0 +1,3 @@
+policy,pd_cutoff,approval_rate,approved_default_rate,profit,losses_avoided,good_loans_declined,defaults_avoided
+Approve everyone (baseline),1.0,1.0,0.1052,586339469.5895,0.0,0,0
+Model cutoff PD <= 0.230,0.2296,0.9288,0.0876,599471446.9992,37917736.5096,4184,2106

@@ -1,0 +1,5 @@
+metric,value,green,amber,red,status,action_if_red
+Score PSI (dev vs. new loans),0.733,< 0.10,0.10-0.25,> 0.25,RED,Investigate applicant-mix shift; review cutoff and marketing targeting
+Max input CSI,2.358,< 0.10,0.10-0.25,> 0.25,RED,Deep-dive the drifting input (sector)
+AUC drop vs. development,0.073,< 0.03,0.03-0.05,> 0.05,RED,Rebuild model on recent vintages
+Actual / expected default rate,1.88,0.90-1.10,1.10-1.25,> 1.25,RED,"Recalibrate PDs, tighten cutoff, re-price riskiest tiers"

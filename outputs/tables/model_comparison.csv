@@ -1,0 +1,5 @@
+model,sample,rows,auc,gini,ks,brier,avg_predicted_pd,actual_default_rate
+Logistic Regression,validation,88390,0.6918,0.3836,0.285,0.0899,0.1055,0.1052
+Logistic Regression,test,88390,0.6877,0.3755,0.2738,0.0899,0.1054,0.1052
+Gradient Boosting,validation,88390,0.7422,0.4845,0.3474,0.086,0.1053,0.1052
+Gradient Boosting,test,88390,0.7395,0.479,0.3415,0.0861,0.1052,0.1052

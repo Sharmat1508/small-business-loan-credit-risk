@@ -1,0 +1,85 @@
+feature,coefficient,odds_ratio,direction
+sector = Health Care & Social Assistance (vs. Accommodation & Food Services),-0.6943958592418327,0.4993760502964748,decreases risk
+state = VT (vs. AK),-0.6624234905068735,0.5156002667767842,decreases risk
+state = AR (vs. AK),0.6533971624215781,1.9220592982155493,increases risk
+urban_rural = Undefined (vs. Rural),-0.6015898115712838,0.5479398221980447,decreases risk
+state = NH (vs. AK),-0.5983116753266176,0.5497389909380347,decreases risk
+state = ME (vs. AK),-0.5765300868393082,0.5618445398496348,decreases risk
+state = MT (vs. AK),-0.4998947739848891,0.6065944858750251,decreases risk
+state = KY (vs. AK),0.48762924333856517,1.6284509789866168,increases risk
+state = RI (vs. AK),-0.440636824271319,0.6436264136237894,decreases risk
+state = LA (vs. AK),0.4405309192472578,1.5535317995325983,increases risk
+state = MA (vs. AK),-0.4252923810103609,0.6535786632011005,decreases risk
+sector = Professional & Technical Services (vs. Accommodation & Food Services),-0.4243719795447957,0.6541804948814669,decreases risk
+"sector = Mining, Oil & Gas (vs. Accommodation & Food Services)",-0.41149743077576384,0.6626572235072948,decreases risk
+state = OK (vs. AK),0.4101118337444062,1.506986307610976,increases risk
+state = WA (vs. AK),-0.34775196252613416,0.7062740369182513,decreases risk
+state = TX (vs. AK),0.3422433886199589,1.4081029720499971,increases risk
+state = DC (vs. AK),0.3339102705641688,1.3964178381679941,increases risk
+state = NJ (vs. AK),-0.32777611498016884,0.72052431624952,decreases risk
+state = CT (vs. AK),-0.3272360943694825,0.7209135193101743,decreases risk
+state = WV (vs. AK),0.29988431237774826,1.3497026546528335,increases risk
+state = AZ (vs. AK),-0.29860452160698675,0.7418527381573404,decreases risk
+sector = Finance & Insurance (vs. Accommodation & Food Services),-0.2957473733102972,0.7439753523123094,decreases risk
+out_of_state_bank (+1 std dev),0.2954862079742459,1.3437795562143455,increases risk
+sector = Unknown (vs. Accommodation & Food Services),-0.2930018710973969,0.7460207448184418,decreases risk
+state = WY (vs. AK),-0.2895617343229616,0.7485915776901497,decreases risk
+state = PA (vs. AK),-0.2851663570348627,0.7518891618631531,decreases risk
+state = IL (vs. AK),0.28113270964747716,1.324629383369691,increases risk
+state = MS (vs. AK),0.27854547768138477,1.3212066894466021,increases risk
+revolving_line = Yes (vs. No),-0.2733560183424877,0.7608218728643775,decreases risk
+state = OH (vs. AK),0.2632885023580605,1.3012020646690288,increases risk
+state = AL (vs. AK),0.2598019251114862,1.2966732228234235,increases risk
+sector = Educational Services (vs. Accommodation & Food Services),-0.2570442681342478,0.7733339789553003,decreases risk
+state = ID (vs. AK),-0.25482861294316755,0.7750493200006214,decreases risk
+state = SD (vs. AK),-0.24962083253578587,0.7790961349798285,decreases risk
+state = NM (vs. AK),-0.2476019801812669,0.7806706038216298,decreases risk
+state = NE (vs. AK),0.23199851292248688,1.2611178534469338,increases risk
+revolving_line = Unknown (vs. No),0.23001790387624782,1.2586225439500236,increases risk
+log_loan_amount (+1 std dev),-0.21851413875987163,0.8037121158717107,decreases risk
+state = UT (vs. AK),-0.2129963967855002,0.8081590491816463,decreases risk
+state = OR (vs. AK),-0.20718653835537468,0.8128680047834382,decreases risk
+state = GA (vs. AK),0.20127822709647075,1.2229649864899395,increases risk
+sector = Admin & Support Services (vs. Accommodation & Food Services),-0.1993048552581662,0.8193000873178868,decreases risk
+low_doc = Unknown (vs. No),-0.19401683243452142,0.8236440402175184,decreases risk
+sector = infrequent_sklearn (vs. Accommodation & Food Services),-0.1777594690205698,0.8371437582822734,decreases risk
+sector = Other Services (vs. Accommodation & Food Services),-0.17423000221664264,0.8401036497339095,decreases risk
+business_age = New (vs. Existing),0.1628348258205436,1.176842289674431,increases risk
+sector = Agriculture & Forestry (vs. Accommodation & Food Services),-0.15404878432574448,0.8572302005940315,decreases risk
+sba_guarantee_pct (+1 std dev),-0.1485392111171776,0.8619662078498693,decreases risk
+low_doc = Yes (vs. No),-0.1457231910539586,0.864396942877991,decreases risk
+state = FL (vs. AK),0.145717374170399,1.1568691807306715,increases risk
+sector = Utilities (vs. Accommodation & Food Services),-0.14014251174306172,0.8692343504690724,decreases risk
+state = DE (vs. AK),-0.1342356794405088,0.8743839659937902,decreases risk
+state = NC (vs. AK),0.1281570755664138,1.1367315414253871,increases risk
+state = VA (vs. AK),-0.1225033133558305,0.8847029736028714,decreases risk
+state = MN (vs. AK),-0.11698934282932026,0.8895946736751666,decreases risk
+sector = Retail Trade (vs. Accommodation & Food Services),0.1126654023737034,1.1192573694290224,increases risk
+state = ND (vs. AK),-0.1087016702878636,0.8969979787343005,decreases risk
+state = MI (vs. AK),0.10866288029106053,1.1147864704962924,increases risk
+state = CA (vs. AK),-0.10684084825571391,0.8986686862985547,decreases risk
+business_age = Unknown (vs. Existing),-0.10472604405744987,0.9005712056280515,decreases risk
+state = IN (vs. AK),0.09774235598137697,1.1026786499485948,increases risk
+state = KS (vs. AK),0.0953187691292234,1.1000094482979657,increases risk
+state = TN (vs. AK),0.08765654582357169,1.0916131385455845,increases risk
+sector = Manufacturing (vs. Accommodation & Food Services),-0.08196038160082915,0.9213084587395851,decreases risk
+state = NV (vs. AK),0.07911581956118659,1.0823296697587281,increases risk
+state = MO (vs. AK),0.07501618796335034,1.0779015997749926,increases risk
+state = CO (vs. AK),0.0749296215750653,1.0778082937652138,increases risk
+sector = Construction (vs. Accommodation & Food Services),-0.06477380458542642,0.9372794477148042,decreases risk
+log_jobs_created (+1 std dev),-0.05861293115525932,0.9430717322055228,decreases risk
+state = WI (vs. AK),-0.05803687908910358,0.9436151471280102,decreases risk
+sector = Real Estate & Rental (vs. Accommodation & Food Services),0.04751132599452979,1.0486580781496821,increases risk
+state = SC (vs. AK),0.04425650844942918,1.0452504360730517,increases risk
+state = HI (vs. AK),-0.04042410490671325,0.9603820500308293,decreases risk
+log_jobs_retained (+1 std dev),-0.03680012225468907,0.9638687720134467,decreases risk
+state = NY (vs. AK),-0.03595899463405274,0.9646798497223683,decreases risk
+urban_rural = Urban (vs. Rural),-0.0357431912264716,0.9648880533858852,decreases risk
+"sector = Arts, Entertainment & Recreation (vs. Accommodation & Food Services)",0.03378364643988098,1.0343607948773264,increases risk
+is_franchise (+1 std dev),0.033032881662434406,1.033584524659991,increases risk
+log_employees (+1 std dev),-0.03283608822606091,0.9676971635488618,decreases risk
+sector = Transportation & Warehousing (vs. Accommodation & Food Services),-0.02646470888668614,0.9738824126236534,decreases risk
+state = IA (vs. AK),0.025810561579086375,1.0261465384797868,increases risk
+state = MD (vs. AK),0.013540996708364672,1.0136330912186253,increases risk
+sector = Wholesale Trade (vs. Accommodation & Food Services),0.005815430887993124,1.0058323733328163,increases risk
+sector = Information (vs. Accommodation & Food Services),-0.005802732106265889,0.9942140712262265,decreases risk

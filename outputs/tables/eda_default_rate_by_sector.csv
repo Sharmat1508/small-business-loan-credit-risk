@@ -1,0 +1,19 @@
+sector,loans,default_rate_pct,loss_rate_pct,avg_loan_usd
+Real Estate & Rental,13471,28.85,9.51,162897.0
+Finance & Insurance,9467,28.43,9.28,133868.0
+Transportation & Warehousing,22373,26.53,10.13,118545.0
+Information,11319,24.85,8.58,143572.0
+Educational Services,6390,24.26,10.71,135789.0
+Admin & Support Services,32431,23.56,10.88,103048.0
+Construction,65783,23.32,10.3,132637.0
+Retail Trade,125287,22.76,9.79,163839.0
+Accommodation & Food Services,67403,22.05,9.45,254274.0
+"Arts, Entertainment & Recreation",14488,20.68,8.34,216934.0
+Other Services,71325,19.73,8.4,158780.0
+Wholesale Trade,47881,19.6,5.96,236361.0
+Professional & Technical Services,67465,19.14,6.92,138655.0
+Manufacturing,66636,15.43,5.98,266976.0
+Utilities,656,14.33,4.9,163925.0
+Health Care & Social Assistance,54632,10.42,4.59,205516.0
+Agriculture & Forestry,8773,9.08,5.91,268507.0
+"Mining, Oil & Gas",1817,8.2,3.48,261522.0

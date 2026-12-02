@@ -1,0 +1,9 @@
+input,type,psi,status
+sector,categorical,2.3584,RED
+urban_rural,categorical,2.2841,RED
+sba_guarantee_pct,numeric,1.3829,RED
+low_doc,categorical,0.6011,RED
+revolving_line,categorical,0.3477,RED
+log_loan_amount,numeric,0.3133,RED
+log_employees,numeric,0.1751,AMBER
+business_age,categorical,0.0135,GREEN

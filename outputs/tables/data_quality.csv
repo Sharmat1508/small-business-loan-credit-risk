@@ -1,0 +1,20 @@
+column,dtype,null_count,distinct_values,example_value
+loan_id,str,0,869280,1000014003
+state,str,0,51,IN
+approval_fy,int32,0,25,1997
+sector,str,0,21,Retail Trade
+term_months,int32,0,397,84
+num_employees,int32,0,579,4
+business_age,str,0,3,New
+jobs_created,int32,0,239,0
+jobs_retained,int32,0,350,0
+is_franchise,int32,0,2,0
+urban_rural,str,0,3,Undefined
+revolving_line,str,0,3,No
+low_doc,str,0,3,Yes
+out_of_state_bank,int32,0,2,1
+real_estate_backed,int32,0,2,0
+gross_approved,float64,0,21748,60000.0
+sba_guarantee_pct,float64,0,13697,0.8
+chargeoff_amount,float64,0,78060,0.0
+defaulted,int32,0,2,0

@@ -1,0 +1,4 @@
+hypothesis,group_a,group_a_default_rate_pct,group_b,group_b_default_rate_pct,difference_pct_pts,chi_square,p_value,conclusion
+H1: New businesses default more than established ones,New,18.28,Existing,16.83,1.45,257.8,5.139051329342477e-58,Significant (p < 0.05) - reject H0
+H2: Real-estate-backed loans default less than other loans,Other,20.32,Real estate,1.43,18.89,29799.9,0.0,Significant (p < 0.05) - reject H0
+H3: Loans from out-of-state banks default more,Out-of-state,25.33,In-state,9.79,15.54,36735.2,0.0,Significant (p < 0.05) - reject H0

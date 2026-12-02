@@ -1,0 +1,19 @@
+dimension,segment,loans,default_rate_pct,loss_rate_pct
+Business age,New,245243,18.28,9.12
+Business age,Existing,622929,16.83,5.98
+Business age,Unknown,1108,5.87,2.15
+Collateral,Not real-estate backed,726849,20.32,10.75
+Collateral,Real-estate backed,142431,1.43,1.11
+Franchise,Independent,818884,17.38,6.65
+Franchise,Franchise,50396,14.85,7.42
+Lender location,Out-of-state bank,415900,25.33,10.44
+Lender location,In-state bank,453380,9.79,4.16
+Location,Urban,469281,24.48,9.71
+Location,Rural,105060,18.76,8.38
+Location,Undefined,294939,5.15,2.39
+Low-doc program,Unknown,5999,26.29,7.9
+Low-doc program,No,753112,18.36,6.74
+Low-doc program,Yes,110169,8.99,6.17
+Revolving line of credit,Yes,200631,25.41,15.57
+Revolving line of credit,Unknown,277255,16.29,7.21
+Revolving line of credit,No,391394,13.7,5.12
